@@ -1,0 +1,20 @@
+{
+  "name": "synthetic_face_masks",
+  "package": "synthetic-face-masks",
+  "version": "1.0.0",
+  "title": "مكتبة synthetic_face_masks للغة APL",
+  "description": "مكتبة face_mask للغة APL. كلمات عربية للغة APL تلف حزمة face_mask.",
+  "entry": "synthetic_face_masks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "synthetic-face-masks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "synthetic_face_masks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-synthetic_face_masks"
+}
